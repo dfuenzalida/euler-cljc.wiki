@@ -1,4 +1,4 @@
-## Requirements
+## Requisites
 
 This package uses the [Clojure command line tool](https://clojure.org/guides/getting_started), so you need to install it for your operating system.
 
