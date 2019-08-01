@@ -16,4 +16,4 @@ The latest version of the [Calva extension](https://marketplace.visualstudio.com
 
 ### Windows notes
 
-* Install the new Clojure command line tool as described on the [Clojure Github wiki](https://github.com/clojure/tools.deps.alpha/wiki/clj-on-Windows). I used the first option (that uses a Powershell module in the Documents folder) but has the advantage of not requiring admin privileges.
+* Install the new Clojure command line tool as described on the [Clojure Github wiki](https://github.com/clojure/tools.deps.alpha/wiki/clj-on-Windows). I used the first option (that uses a Powershell module in the Documents folder but has the advantage of not requiring admin privileges).
